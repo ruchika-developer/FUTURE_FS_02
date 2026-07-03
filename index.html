@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CRM Dashboard</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+<div class="logo">
+
+<i class="fa-solid fa-chart-pie"></i>
+
+<h2>CRM</h2>
+
+</div>
+
+<ul>
+
+<li class="active">
+<i class="fa-solid fa-house"></i>
+<span>Dashboard</span>
+</li>
+
+<li>
+<i class="fa-solid fa-chart-line"></i>
+<span>Analytics</span>
+</li>
+
+<li>
+<i class="fa-solid fa-users"></i>
+<span>Customers</span>
+</li>
+
+<li>
+<i class="fa-solid fa-user-group"></i>
+<span>Leads</span>
+</li>
+
+<li>
+<i class="fa-solid fa-cart-shopping"></i>
+<span>Orders</span>
+</li>
+
+<li>
+<i class="fa-solid fa-wallet"></i>
+<span>Payments</span>
+</li>
+
+<li>
+<i class="fa-solid fa-calendar"></i>
+<span>Calendar</span>
+</li>
+
+<li>
+<i class="fa-solid fa-message"></i>
+<span>Messages</span>
+</li>
+
+<li>
+<i class="fa-solid fa-gear"></i>
+<span>Settings</span>
+</li>
+
+</ul>
+
+</div>
+
+<!-- Main -->
+
+<div class="main">
+
+<header>
+
+<div class="search">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input type="text" placeholder="Search">
+
+</div>
+
+<div class="header-right">
+
+<i class="fa-regular fa-bell"></i>
+
+<img src="photo.jpg.jpeg"alt="profile">
+
+</div>
+
+</header>
+
+<!-- Cards -->
+
+<div class="cards">
+
+<div class="card">
+
+<h4>Product Sales</h4>
+
+<h2>$546,087</h2>
+
+<p>+25% this month</p>
+
+</div>
+
+<div class="card">
+
+<h4>Total Revenue</h4>
+
+<h2>$243,450</h2>
+
+<p>+12% this month</p>
+
+</div>
+
+<div class="card blue">
+
+<h4>Annual Revenue</h4>
+
+<h2>$873,464</h2>
+
+<p>+31% this year</p>
+
+</div>
+
+</div>
+
+<!-- Charts Start -->
+
+<div class="charts">
+    <!-- Charts Row 1 -->
+
+<div class="chart-box">
+
+<div class="chart-header">
+
+<h3>Lead Source</h3>
+
+<select>
+<option>Monthly</option>
+<option>Weekly</option>
+<option>Yearly</option>
+</select>
+
+</div>
+
+<canvas id="leadChart"></canvas>
+
+</div>
+
+<div class="chart-box">
+
+<div class="chart-header">
+
+<h3>Sales Stage</h3>
+
+<select>
+<option>Monthly</option>
+<option>Weekly</option>
+<option>Yearly</option>
+</select>
+
+</div>
+
+<canvas id="salesChart"></canvas>
+
+</div>
+
+<!-- Charts Row 2 -->
+
+<div class="chart-box large">
+
+<div class="chart-header">
+
+<h3>Monthly Revenue</h3>
+
+<select>
+<option>2026</option>
+<option>2025</option>
+</select>
+
+</div>
+
+<canvas id="revenueChart"></canvas>
+
+</div>
+
+<div class="chart-box">
+
+<div class="chart-header">
+
+<h3>Users Growth</h3>
+
+<select>
+<option>2026</option>
+<option>2025</option>
+</select>
+
+</div>
+
+<canvas id="userChart"></canvas>
+
+</div>
+
+</div>
+
+<!-- Recent Orders -->
+
+<div class="table-section">
+
+<div class="table-header">
+
+<h3>Recent Orders</h3>
+
+<button>View All</button>
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Customer</th>
+
+<th>Product</th>
+
+<th>Status</th>
+
+<th>Amount</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>#1001</td>
+
+<td>Riya Sharma</td>
+
+<td>Laptop</td>
+
+<td><span class="success">Completed</span></td>
+
+<td>$1200</td>
+
+</tr>
+
+<tr>
+
+<td>#1002</td>
+
+<td>Aman Kumar</td>
+
+<td>Keyboard</td>
+
+<td><span class="pending">Pending</span></td>
+
+<td>$90</td>
+
+</tr>
+
+<tr>
+
+<td>#1003</td>
+
+<td>Priya Singh</td>
+
+<td>Headphone</td>
+
+<td><span class="success">Completed</span></td>
+
+<td>$180</td>
+
+</tr>
+
+<tr>
+
+<td>#1004</td>
+
+<td>Rahul Roy</td>
+
+<td>Monitor</td>
+
+<td><span class="cancel">Cancelled</span></td>
+
+<td>$300</td>
+
+</tr>
+
+<tr>
+
+<td>#1005</td>
+
+<td>Sneha Patel</td>
+
+<td>Mouse</td>
+
+<td><span class="pending">Pending</span></td>
+
+<td>$40</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+<!-- Right Panel -->
+
+<div class="right-panel">
+
+<div class="profile-card">
+
+<img src="photo.jpg.jpeg" alt="Ruchi Kumari">
+
+<h3>Ruchi Kumari</h3>
+
+<p>Frontend Developer</p>
+
+<button>Edit Profile</button>
+
+</div>
+
+<div class="activity">
+
+<h3>Recent Activity</h3>
+
+<ul>
+
+<li>✔️ New customer added</li>
+
+<li>✔️ Revenue updated</li>
+
+<li>✔️ Sales report generated</li>
+
+<li>✔️ Meeting scheduled</li>
+
+<li>✔️ Project completed</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
